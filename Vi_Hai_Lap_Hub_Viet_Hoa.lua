@@ -2281,7 +2281,7 @@ local lib = loadstring(game:HttpGet("https://raw.githubusercontent.com/bloxfruit
 local v237 = lib:CreateWindow({
 	Title = "Vi Hai Lap Hub",
 	Subtitle = "Blox Fruit Script",
-	Image = "rbxassetid://5009915795"
+	Image = "rbxassetid://103919754470528"
 })
 local t15 = {
 	Info = v237:AddTab("Thông Tin & Trạng Thái"),
@@ -31471,6 +31471,6 @@ end
 lib:Notify({
 	Title = "Vi Hai Lap Hub",
 	Description = "Vi Hai Lap Hub đã sẵn sàng!",
-	Icon = "rbxassetid://5009915795",
+	Icon = "rbxassetid://103919754470528",
 	Duration = 5
 })
